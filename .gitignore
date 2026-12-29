@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Streamlit secrets (MySQL password!)
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# if you don't want to push CSV data files
+# data/raw/*.csv
+# data/cleaned/*.csv
